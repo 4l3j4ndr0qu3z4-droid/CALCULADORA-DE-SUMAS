@@ -1,0 +1,103 @@
+/* =========================================================
+   interfazprincipal.css  ->  InterfazPrincipal.fxml
+   Ventana de 251 x 401. Los estilos especificos usan el fx:id
+   (JavaFX lo toma como id CSS), asi que no hace falta styleClass.
+   ========================================================= */
+
+/* ---------- Fondo de la ventana ---------- */
+.root,
+.mainFxmlClass {
+    -fx-background-color: #1E293B;
+    -fx-font-family: "Segoe UI", "Roboto", "Arial", sans-serif;
+    -fx-border-color: #334155;
+    -fx-border-width: 1px;
+}
+
+/* ---------- Etiquetas (Numero 1, Numero 2, subtitulo, "La suma es:") ---------- */
+.label {
+    -fx-text-fill: #CBD5E1;
+    -fx-font-size: 12px;
+    -fx-font-weight: normal;
+}
+
+/* Titulo: fx:id="lblTitulo" */
+#lblTitulo {
+    -fx-text-fill: #F8FAFC;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+/* ---------- Campos de texto ----------
+   Alto de 25px en el FXML: padding vertical reducido para que no se corte el texto */
+.text-field {
+    -fx-background-color: #0F172A;
+    -fx-text-fill: #F8FAFC;
+    -fx-prompt-text-fill: #64748B;
+    -fx-highlight-fill: #2563EB;
+    -fx-highlight-text-fill: #FFFFFF;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+    -fx-background-radius: 8px;
+    -fx-border-color: #334155;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+    -fx-padding: 2px 6px;
+}
+
+.text-field:focused {
+    -fx-border-color: #2563EB;
+    -fx-background-color: #131F38;
+}
+
+/* Campo con dato invalido (lo activa el controlador) */
+.text-field.campo-error,
+.text-field.campo-error:focused {
+    -fx-border-color: #EF4444;
+    -fx-background-color: #2A1218;
+}
+
+/* Campo del resultado: fx:id="txtResultado" */
+#txtResultado {
+    -fx-background-color: #062E22;
+    -fx-text-fill: #10B981;
+    -fx-border-color: #10B981;
+    -fx-border-width: 1.5px;
+}
+
+/* ---------- Botones ----------
+   "Limpiar" mide solo 55px en el FXML; el min-width evita que se
+   recorte a "Lim...". Alto minimo 25px para que ambos queden iguales. */
+.button {
+    -fx-background-color: #334155;
+    -fx-text-fill: #F8FAFC;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+    -fx-padding: 4px 10px;
+    -fx-min-width: 64px;
+    -fx-min-height: 25px;
+}
+
+.button:hover {
+    -fx-background-color: #475569;
+}
+
+.button:pressed {
+    -fx-background-color: #1E293B;
+}
+
+/* Boton principal: fx:id="btnSumar" */
+#btnSumar {
+    -fx-background-color: #2563EB;
+    -fx-text-fill: #FFFFFF;
+}
+
+#btnSumar:hover {
+    -fx-background-color: #1D4ED8;
+}
+
+#btnSumar:pressed {
+    -fx-background-color: #1E40AF;
+}

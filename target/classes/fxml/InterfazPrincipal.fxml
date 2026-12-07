@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+
+<AnchorPane id="AnchorPane" prefHeight="401.0" prefWidth="251.0" styleClass="mainFxmlClass" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/21" fx:controller="espoch.edu.ec.calculadorafx.controlador.interfaz.InterfazPrincipalController">
+    <stylesheets>
+        <URL value="@/styles/interfazprincipal.css" />
+    </stylesheets>
+   <children>
+      <Pane prefHeight="400.0" prefWidth="251.0">
+         <children>
+            <Button fx:id="btnSumar" layoutX="41.0" layoutY="213.0" mnemonicParsing="false" onAction="#onSumar" text="Sumar" />
+            <Button fx:id="btnLimpiar" layoutX="113.0" layoutY="213.0" mnemonicParsing="false" onAction="#onLimpiar" prefHeight="25.0" prefWidth="55.0" text="Limpiar" />
+            <Label layoutX="19.0" layoutY="87.0" prefHeight="32.0" prefWidth="214.0" text="Ingresa tus dos numeros a sumar" />
+            <Label fx:id="lblTitulo" layoutX="33.0" layoutY="48.0" prefHeight="32.0" prefWidth="214.0" text="CALCULADORA DE SUMAS" />
+            <Label layoutX="128.0" layoutY="119.0" prefHeight="32.0" prefWidth="79.0" text="Numero 2" />
+            <Label layoutX="27.0" layoutY="120.0" prefHeight="29.0" prefWidth="78.0" text="Numero 1" />
+            <Label layoutX="66.0" layoutY="257.0" prefHeight="32.0" prefWidth="79.0" text="La suma es:" />
+            <TextField fx:id="txtNumero1" layoutX="14.0" layoutY="158.0" prefHeight="25.0" prefWidth="78.0" />
+            <TextField fx:id="txtNumero2" layoutX="126.0" layoutY="158.0" prefHeight="25.0" prefWidth="78.0" />
+            <TextField fx:id="txtResultado" layoutX="74.0" layoutY="303.0" prefHeight="25.0" prefWidth="78.0" />
+         </children>
+      </Pane>
+   </children>
+</AnchorPane>
