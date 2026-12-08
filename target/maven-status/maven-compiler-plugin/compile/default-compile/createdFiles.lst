@@ -1,3 +1,7 @@
-espoch\edu\ec\calculadorafx\App.class
+espoch\edu\ec\calculadorafx\controlador\interfaz\ControladorInterfaz.class
+espoch\edu\ec\calculadorafx\modelo\access\InterfazOperacion.class
+espoch\edu\ec\calculadorafx\controlador\modelo\ControladorModelo.class
 module-info.class
-espoch\edu\ec\calculadorafx\controlador\interfaz\InterfazPrincipalController.class
+espoch\edu\ec\calculadorafx\modelo\object\Operacion.class
+espoch\edu\ec\calculadorafx\modelo\data\Operaciones.class
+espoch\edu\ec\calculadorafx\App.class

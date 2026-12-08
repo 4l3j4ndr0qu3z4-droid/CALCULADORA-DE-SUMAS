@@ -7,12 +7,13 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.layout.Pane?>
 
-<AnchorPane id="AnchorPane" prefHeight="401.0" prefWidth="251.0" styleClass="mainFxmlClass" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/21" fx:controller="espoch.edu.ec.calculadorafx.controlador.interfaz.InterfazPrincipalController">
+<AnchorPane id="AnchorPane" prefHeight="401.0" prefWidth="251.0" styleClass="mainFxmlClass" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="espoch.edu.ec.calculadorafx.controlador.interfaz.ControladorInterfaz"
+ >
     <stylesheets>
         <URL value="@/styles/interfazprincipal.css" />
     </stylesheets>
    <children>
-      <Pane prefHeight="400.0" prefWidth="251.0">
+      <Pane layoutY="1.0" prefHeight="400.0" prefWidth="251.0">
          <children>
             <Button fx:id="btnSumar" layoutX="41.0" layoutY="213.0" mnemonicParsing="false" onAction="#onSumar" text="Sumar" />
             <Button fx:id="btnLimpiar" layoutX="113.0" layoutY="213.0" mnemonicParsing="false" onAction="#onLimpiar" prefHeight="25.0" prefWidth="55.0" text="Limpiar" />
