@@ -1,14 +1,12 @@
 package espoch.edu.ec.calculadorafx.controlador.interfaz;
 
 import espoch.edu.ec.calculadorafx.controlador.modelo.ControladorModelo;
-import java.math.BigDecimal;
 import java.net.URL;
 import java.util.ResourceBundle;
 import javafx.fxml.FXML;
 import javafx.fxml.Initializable;
 import javafx.scene.control.TextField;
 import javafx.scene.control.Button;
-import javafx.scene.control.TextFormatter;
 
 public class ControladorInterfaz implements Initializable {
 
@@ -20,12 +18,6 @@ public class ControladorInterfaz implements Initializable {
 
     @FXML
     private TextField txtResultado;
-
-    @FXML
-    private Button btnSumar;
-
-    @FXML
-    private Button btnLimpiar;
 
     private ControladorModelo controladorModelo = new ControladorModelo();
 
@@ -39,13 +31,11 @@ public class ControladorInterfaz implements Initializable {
 
     @Override
     public void initialize(URL url, ResourceBundle rb) {
-        this.controladorModelo = new ControladorModelo();
     }
 
     @FXML
     private void onSumar() {
         this.controladorModelo.controlarOperaciones(this);
-
 
     }
 
